@@ -37,6 +37,7 @@ A collection about rust gamedev resources. PRs welcome.
 - [Ambient](https://github.com/AmbientRun/Ambient): The multiplayer game engine. ![stars](https://img.shields.io/github/stars/AmbientRun/Ambient) ![crates.io version](https://img.shields.io/crates/v/ambient_api.svg) ![crates.io downloads](https://img.shields.io/crates/d/ambient_api.svg)
 - [EmberEngine](https://github.com/EndersGamesDev/EmberEngine): A wgpu game engine around a deterministic simulation; ships with four playable multiplayer web games (WebGPU, WebGL2 fallback). ![stars](https://img.shields.io/github/stars/EndersGamesDev/EmberEngine)
 - [cubacadabra](https://cubacadabra.com/about/): user-generated gaming platform for creators, children, and parents. ![stars](https://img.shields.io/github/stars/cubacadabra/rust)
+- [Toglox](https://github.com/ciao22king/Toglox): A small 3D world engine in Rust with a Studio scene editor, its own go-like scripting language for worlds and peer-to-peer multiplayer. Early beta. ![stars](https://img.shields.io/github/stars/ciao22king/Toglox)
 
 ## Graphics
 - [wgpu](https://github.com/gfx-rs/wgpu): Safe and portable GPU abstraction in Rust, implementing WebGPU API. ![stars](https://img.shields.io/github/stars/gfx-rs/wgpu) ![crates.io version](https://img.shields.io/crates/v/wgpu.svg) ![crates.io downloads](https://img.shields.io/crates/d/wgpu.svg)
