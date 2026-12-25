@@ -56,6 +56,7 @@ learning materials
 ## Games
 - [veloren](https://github.com/veloren/veloren): An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. ![stars](https://img.shields.io/github/stars/veloren/veloren)
 - [jumpy](https://github.com/fishfolk/jumpy): Tactical 2D shooter in fishy pixels style. Made with Rust-lang and Bevy. ![stars](https://img.shields.io/github/stars/fishfolk/jumpy)
+- [VIRO](https://littledungeons.github.io/viro/): 3D swarm game about spreading an outbreak through a toy city, made with Rust and wgpu. The crowd is simulated in compute shaders. Commercial, with a free demo that runs in the browser (needs WebGPU).
 
 ## Bevy Engine
 ### Books
